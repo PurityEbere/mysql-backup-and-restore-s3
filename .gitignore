@@ -1,0 +1,5 @@
+*.gz
+*.sql.bak
+.env
+*.pem
+backup_v*.sql
